@@ -37,6 +37,25 @@ to an ordinary app — root + a gadget-capable kernel are required).
 Full instructions: [docs/BUILD_AND_INSTALL.md](docs/BUILD_AND_INSTALL.md)
 (including USB-debugging setup and how to build both halves from source).
 
+## Screenshots
+
+**Android — setup screen** (live USB round-trip distribution, bindings, START):
+
+<img src="screenshots/android-setup.png" width="340" alt="Android setup screen showing USB connected, live RTT distribution, D/F bindings and the START button">
+
+**Android — controller mode** (whole screen is the touch surface; slot indicator lights green while held):
+
+<img src="screenshots/android-controller.png" width="340" alt="Android controller mode, idle">
+<img src="screenshots/android-controller-pressed.png" width="340" alt="Android controller mode with first finger held, slot 1 lit">
+
+**Windows companion** (live event log — real two-finger play in progress):
+
+<img src="screenshots/windows-companion.png" width="760" alt="Windows companion window showing connected status, D/F bindings and DOWN/UP events being injected">
+
+**Linux companion** (terminal output, stub backend driven by the phone simulator):
+
+<img src="screenshots/linux-companion.png" width="760" alt="Linux companion terminal output showing HELLO bindings and DOWN/UP injection lines">
+
 ## Documentation
 
 | Document | Contents |
