@@ -105,4 +105,11 @@ dist/                prebuilt binaries from the reference build (rebuildable)
 Developed and tested against a Moto G Stylus (2025) on Android 16 over USB:
 simultaneous two-finger D+F with independent release observed end-to-end, and
 the app's own PING/PONG-over-USB round-trip displayed **1.9–5.5 ms** across
-spot samples. Details and caveats in [docs/LATENCY.md](docs/LATENCY.md).
+spot samples (full distribution: p50 2.6 ms RTT over 348 samples). Details
+and caveats in [docs/LATENCY.md](docs/LATENCY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE). Prebuilt binaries for each release are
+attached to the GitHub release; everything can also be rebuilt from source
+(see [docs/BUILD_AND_INSTALL.md](docs/BUILD_AND_INSTALL.md)).
