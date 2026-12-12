@@ -1,0 +1,10 @@
+# Build intermediates / machine-local files (dist/ holds reference binaries)
+.gradle/
+**/build/
+android-app/app/build/
+tools/KeyHookChecker.exe
+*.log
+companion-settings.ini
+local.properties
+.idea/
+*.iml

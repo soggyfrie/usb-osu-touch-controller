@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "$APPDIR/usr/bin/usb-osu-touch-companion" "$@"

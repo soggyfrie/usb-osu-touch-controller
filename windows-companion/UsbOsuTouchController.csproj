@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Visual Studio / dotnet build definition.
+    Target: .NET Framework 4.8 (in-place on Windows 10/11; no runtime install needed).
+    The code is written in C# 5-compatible syntax so build.bat can also compile
+    it with the csc.exe shipped in the .NET Framework directory.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>UsbOsuTouchController</AssemblyName>
+    <RootNamespace>UsbOsuTouchController</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Deterministic>true</Deterministic>
+    <!-- Allows `dotnet build` on machines without the .NET Framework targeting pack. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="src\*.cs" />
+  </ItemGroup>
+
+</Project>

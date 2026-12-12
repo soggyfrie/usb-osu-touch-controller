@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=USB osu! Touch Controller
+GenericName=Phone touch to keyboard companion
+Comment=Turns an Android phone touchscreen (over USB/adb reverse) into D/F-style keyboard keys via a virtual evdev keyboard
+Exec=usb-osu-touch-companion
+Icon=usb-osu-touch-companion
+Terminal=true
+Categories=Utility;Game;
+Keywords=osu;touch;keyboard;usb;adb;rhythm;

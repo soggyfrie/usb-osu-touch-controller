@@ -1,0 +1,9 @@
+# Build artifacts (rebuild via build-linux.sh / build-appimage.ps1)
+.build/
+staging/
+dist/
+payload.squashfs
+usb-osu-touch-companion.linux
+AppDir/usr/bin/usb-osu-touch-companion
+packaging/mksqfs/mksqfs.exe
+*.AppImage
